@@ -26,12 +26,5 @@ Outside of my studies, I spend my time building and maintaining my homelab, work
 
 ---
 
-## Experience
 
-* **Walmart Distribution Center** | Systems Operator *(Feb 2022 – July 2026)*
-  * Managed user accounts and access controls.
-  * Troubleshot network connectivity and hardware issues in a high-volume warehouse environment.
-  * Handled system operations and support tasks to keep daily workflows running smoothly.
-
----
 

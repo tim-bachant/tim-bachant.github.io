@@ -21,19 +21,24 @@
   weight = 20
 
 [[main]]
+  name = "Labs"
+  pageRef = "labs"
+  weight = 30
+
+[[main]]
   name = "Blog"
   pageRef = "posts"
-  weight = 30
+  weight = 40
 
 [[main]]
   name = "Contact"
   pageRef = "contact"
-  weight = 40
+  weight = 50
 
 [[main]]
   name = "About"
   pageRef = "about"
-  weight = 50
+  weight = 60
 
 
 
